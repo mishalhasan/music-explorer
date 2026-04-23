@@ -31,8 +31,6 @@ A RESTful backend API that allows users to search for music using a third-party 
 Create a `.env` file:
 
 ```env
-PORT=3000
-
 DATABASE_URL=postgresql://postgres.[project-ref]:[YOUR-PASSWORD]@aws-1-eu-central-1.pooler.supabase.com:6543/postgres
 ```
 
@@ -167,5 +165,4 @@ DELETE /api/favorites/:id
 
 ## 👨‍💻 Author
 
-Your Name
-GitHub: https://github.com/mishalhasan
+Mishal Hasan
